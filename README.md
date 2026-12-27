@@ -2,7 +2,7 @@
 
 Loblaw's net income rose 24% in its latest fiscal year. Metro's fell 13% and Empire's fell 72%. How much of that is one-time, and how healthy is each business underneath?
 
-I compared five years of financials for the three companies, adjusted for one-time events, and built a three-year scenario model.
+This project compares five years of financials for the three companies, adjusts for one-time events, and builds a three-year scenario model.
 
 **Tools:** Excel, PowerPoint
 
@@ -38,7 +38,7 @@ The full story is in [the 12-slide presentation](presentation/Canadian_Grocery_A
 - Operating income is a standardized figure from a data provider. It differs from what each company reports.
 - The cost of Metro's labour conflict is the company's own estimate.
 - Loblaw's figures before fiscal 2024 include PC Financial, so its longer trend is not fully comparable.
-- Growth and margin assumptions are mine. The scenarios are not predictions.
+- Growth and margin figures are assumptions. The scenarios are not predictions.
 
 See [sources and assumptions](documentation/Sources_and_Assumptions.md) for details.
 
@@ -53,4 +53,4 @@ documentation/     Sources and assumptions
 
 ## About
 
-Independent student project by Minwoo Kim, Schulich School of Business, York University. Not affiliated with the companies, and not investment advice. I used an AI assistant to help collect data, check figures and draft documents.
+Independent student project by Minwoo Kim, Schulich School of Business, York University. Not affiliated with the companies, and not investment advice. An AI assistant was used to help collect data, check figures and draft documents.

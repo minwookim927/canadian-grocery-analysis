@@ -30,5 +30,5 @@ Older years come from the data provider and were not checked against company rep
 | Operating margin | 7.0% | 6.7% | 4.0% |
 
 - **Downside:** growth 1 point lower and margin 0.6 points lower. The 0.6 matches Metro's actual drop in fiscal 2026.
-- **Upside:** growth 1 point higher and margin 0.3 points higher. This is my judgment.
+- **Upside:** growth 1 point higher and margin 0.3 points higher. This is a judgment, not a measured figure.
 - Loblaw starts from fiscal 2025 sales scaled from 53 weeks to 52.
